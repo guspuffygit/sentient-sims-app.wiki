@@ -44,3 +44,10 @@ It uses a [semi-open source](https://blog.opensource.org/metas-llama-2-license-i
 The current model used is [MythoMax-L2-13B-GPTQ](https://huggingface.co/TheBloke/MythoMax-L2-13B-GPTQ). Other models could be used in place of this, but this requires code changes to the sentient-sims-app to change the prompt formatting. I am constantly testing different models and this model has been the best so far to use.
 
 Instructions and setup can be found here https://github.com/guspuffygit/sentient-sims-llm-exllama
+
+## Other AIs
+There are many other services that could be used as an AI backend. I have investigated novelai and some others to be added as options but I haven't added them yet.
+
+If you want to contribute and add an AI backend to the mod, the app that handles the requests is open source and I welcome contributions!
+
+If you have questions about contributing please visit the [Discord](https://discord.com/invite/JTjbydmUAp).
