@@ -16,6 +16,8 @@ If you report a bug, you can choose to remain anonymous via the in-game report b
 ### OpenAI
 If you use OpenAI as a backend, each interaction and generation is shared with OpenAI.
 
+Your OpenAI API key is never shared with Sentient Sims. Keep this safe and NEVER give it to anyone, treat it like a password. If someone steals your key they can rack up a big bill on your account if you do not have limits set in place. Make sure to set a hard limit in your billing settings https://platform.openai.com/account/billing
+
 ### Sentient Sims AI
 If you use Sentient Sims AI as a backend, each generation is done securely to our servers using security best practices. No content is looked at or saved. Usage data is collected (how many times the AI is used) to understand how well the API is working so I can make code changes and understand if I need to buy more GPUs.
 
