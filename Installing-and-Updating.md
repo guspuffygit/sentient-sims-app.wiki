@@ -20,3 +20,7 @@ When the app updates, a new AppImage will automatically be downloaded in the sam
 ### The Sims 4 Mod Directory
 When using Linux, you will need to change the Mod Directory in the app Settings to wherever the mod directory is for The Sims 4.
 Open Settings -> Mod Directory -> Select the Mods directory for The Sims 4 depending on where you have it installed.
+
+## Updating/Installing Mod
+To install the mod for the first time, or update the mod, click the green Update button in the app. Make sure that The Sims 4 is not running when updating or it won't work!
+![image](https://github.com/guspuffygit/sentient-sims-app/assets/85897841/81b5e566-3fa1-418c-baf4-84c6e28b6801)
