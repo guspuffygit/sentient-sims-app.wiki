@@ -1,1 +1,3 @@
-Welcome to the sentient-sims-app wiki!
+Welcome to the Sentient Sims wiki!
+
+Check the sidebar for links.
