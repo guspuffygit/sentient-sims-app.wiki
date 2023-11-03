@@ -1,0 +1,22 @@
+There are two parts to run Sentient Sims, the app and the mod.
+
+The app will install the mod and handle configuration and communication to whatever AI you are using to play the mod. It has to stay running while you are playing the game. The mod talks to the app to be able to talk to AI because The Sims 4 developers did not include enough code in the game to be able to talk to the AI APIs directly.
+
+To install the mod, first download the mod for you operating system here https://www.sentientsimulations.com/install
+
+## Windows
+
+
+## Mac
+Intel Mac and m1/m2/m3 Macs are supported. Download the Mac version for your type of Mac.
+
+[Sentient Sims Mac Install](https://www.youtube.com/watch?v=F_poaWH4HTk)
+
+## Linux/Steam Deck
+Linux and Steam Deck are supported as an AppImage.
+
+When the app updates, a new AppImage will automatically be downloaded in the same location as where you ran the previous version's AppImage. Click the new version that is downloaded to run the latest version.
+
+### The Sims 4 Mod Directory
+When using Linux, you will need to change the Mod Directory in the app Settings to wherever the mod directory is for The Sims 4.
+Open Settings -> Mod Directory -> Select the Mods directory for The Sims 4 depending on where you have it installed.
