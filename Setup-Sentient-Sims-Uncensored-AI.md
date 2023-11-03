@@ -9,6 +9,7 @@
 1. Click Dropdown and select Sentient Sims Uncensored AI
 1. Navigate to the home page, you should see a Status OK
 ![image](https://github.com/guspuffygit/sentient-sims-app/assets/85897841/3509d349-d70a-4858-9236-7c4f500dd719)
+
 You are ready to play!
 
 If you are having issues, please DM @guspuffy on Discord directly or in [#support](https://discord.com/channels/1098029759201542144/1110714954492940410)
