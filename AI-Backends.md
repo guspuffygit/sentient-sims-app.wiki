@@ -13,6 +13,8 @@ Creating an API Key with Open AI allows the mod to use the API to generate just 
 
 Your API key is a secret and is never sent to Sentient Sims and stays local to your computer.
 
+[Setup OpenAI](https://github.com/guspuffygit/sentient-sims-app/wiki/Setup-OpenAI)
+
 ### OpenAI Free Trial
 OpenAI offers a free trial of their API, but the limits on it are so restrictive that it makes the mod unplayable. You can try this, but you will get errors.
 
