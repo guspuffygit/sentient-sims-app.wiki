@@ -1,8 +1,8 @@
 There are currently three options to use as an AI backend to play Sentient Sims.
 
-* [OpenAI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends/_edit#openai) (Pay-as-you-go)
-* [Sentient Sims Uncensored AI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends/_edit#sentient-sims-uncensored-ai) (Patreon)
-* [Local/Remote AI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends/_edit#localremote-ai-self-hosted) (Free, requires RTX 3090/4090 GPU)
+* [OpenAI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends#openai) (Pay-as-you-go)
+* [Sentient Sims Uncensored AI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends#sentient-sims-uncensored-ai) (Patreon)
+* [Local/Remote AI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends#localremote-ai-self-hosted) (Free, requires RTX 3090/4090 GPU)
 
 ## OpenAI
 Open AI is the service behind ChatGPT. The mod uses the Open AI API and uses the same model that runs ChatGPT.
