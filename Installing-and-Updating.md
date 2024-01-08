@@ -8,6 +8,7 @@ To install the mod, first download the mod for you operating system here https:/
 1. Download the Windows installer
 1. Run the Windows installer
 1. "Windows protected your PC" might pop up. If this pops up, click "More Info"
+
 ![image](https://github.com/guspuffygit/sentient-sims-app/assets/85897841/a3f6b43a-4909-418e-9de3-e5dce53e3b55)
 4. Then click "Run Anyway" to install the app. A certificate costs $300+ per year to maintain to avoid this message, so for now we get this message.
 
