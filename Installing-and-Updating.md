@@ -5,6 +5,14 @@ The app will install the mod and handle configuration and communication to whate
 To install the mod, first download the mod for you operating system here https://www.sentientsimulations.com/install
 
 ## Windows
+1. Download the Windows installer
+1. Run the Windows installer
+1. "Windows protected your PC" might pop up. If this pops up, click "More Info"
+![image](https://github.com/guspuffygit/sentient-sims-app/assets/85897841/a3f6b43a-4909-418e-9de3-e5dce53e3b55)
+4. Then click "Run Anyway" to install the app. A certificate costs $300+ per year to maintain to avoid this message, so for now we get this message.
+![image](https://github.com/guspuffygit/sentient-sims-app/assets/85897841/4742280d-75ec-4d2f-b577-8d848de3eac3)
+5. The app should start now
+6. If a new version is released, Windows should automatically update the app to the new version
 
 
 ## Mac
@@ -20,6 +28,7 @@ NOTE: Mac version of the app does not auto-update. If a new version comes out yo
 xattr -d com.apple.quarantine /Applications/SentientSims.app
 ```
 5. Run SentientSims
+6. If a new version is released, you will need to manually repeat the steps while installing the new version
 
 [Sentient Sims Mac Install](https://www.youtube.com/watch?v=F_poaWH4HTk)
 
