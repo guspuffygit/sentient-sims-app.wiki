@@ -47,4 +47,7 @@ Open Settings -> Mod Directory -> Select the Mods directory for The Sims 4 depen
 
 ## Updating/Installing Mod
 To install the mod for the first time, or update the mod, click the green Update button in the app. Make sure that The Sims 4 is not running when updating or it won't work!
+
 ![image](https://github.com/guspuffygit/sentient-sims-app/assets/85897841/81b5e566-3fa1-418c-baf4-84c6e28b6801)
+
+When a new version is available, the same image will show. Click update to install the latest version of the mod.
