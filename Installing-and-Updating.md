@@ -10,6 +10,8 @@ To install the mod, first download the mod for you operating system here https:/
 ## Mac
 Intel Mac and m1/m2/m3 Macs are supported. Download the Mac version for your type of Mac.
 
+NOTE: Mac version of the app does not auto-update. If a new version comes out you will need to repeat these steps.
+
 1. Download the Mac version for your type of Mac
 1. Install the app
 1. Open terminal
