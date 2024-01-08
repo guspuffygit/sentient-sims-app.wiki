@@ -25,6 +25,6 @@ If you use Sentient Sims AI as a backend, each generation is done securely to ou
 If you run a local version of a model you can keep all data within your own PC, no data will transfer outside of it.
 
 ### Privacy Statement
-As of Nov 3, 2023, Sentient Sims has not received any national security letters, FISA orders, or any other classified request for user information pursuant to the United States Foreign Intelligence Surveillance Act, or any other law enforcement authority, in any country.
+As of Jan 8, 2024, Sentient Sims has not received any national security letters, FISA orders, or any other classified request for user information pursuant to the United States Foreign Intelligence Surveillance Act, or any other law enforcement authority, in any country.
 
 We believe in transparency and the privacy of our users. Unless prohibited from doing so by law, we will remove this statement and provide a transparency report should we ever be legally compelled to disclose user information.
