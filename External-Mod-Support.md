@@ -18,6 +18,8 @@ Note, Wicked Whims support is disabled when using the OpenAI AI backend due to t
 
 If you map out an animation pack, let me know and I will add it here.
 
+I would recommend removing all animation packs when first getting started and installing the supported animation pack to try it out.
+
 * [Amra72](https://www.loverslab.com/files/file/3140-wip-amra72s-sex-animation-for-wickedwhims/)
 
 ## Mapping Animations
