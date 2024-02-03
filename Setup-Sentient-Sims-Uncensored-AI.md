@@ -1,3 +1,7 @@
+### Prerequisite
+[Link your Patreon first!](https://github.com/guspuffygit/sentient-sims-app/wiki/Patreon-Setup)
+
+### Setup
 1. Open the App
 1. Login to the App
 1. Click the Patreon button on the home page to link your Patreon account
