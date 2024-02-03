@@ -20,3 +20,6 @@ When you link your Discord account to Patreon, you will receive the following be
 * Access Patreon only Discord benefits
 
 Follow this link for instructions on how to link your Discord account https://support.patreon.com/hc/en-us/articles/212052266-Getting-Discord-access
+
+## Setting up Sentient Sims AI
+https://github.com/guspuffygit/sentient-sims-app/wiki/Setup-Sentient-Sims-Uncensored-AI
