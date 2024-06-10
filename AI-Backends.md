@@ -39,13 +39,13 @@ To use the Sentient Sims Uncensored AI you will need to subscribe via Patreon. T
 
 
 ## Local/Remote AI (Self Hosted/Free)
-If you would like to run the Sentient Sims Uncensored AI locally, you can do so if you have an RTX 3090/4090 GPU. This large GPU is required because of how AI inference works using large amounts of VRAM.
+If you would like to run the Sentient Sims Uncensored AI locally, you can do so if you have the proper hardware to do so. Easiest and most recommended is using an RTX 3090/4090 GPU. This large GPU is required because of how AI inference works using large amounts of VRAM.
 
-It uses a [semi-open source](https://blog.opensource.org/metas-llama-2-license-is-not-open-source/) fine-tuned model based on [LLaMa 2](https://huggingface.co/blog/llama2).
+Sentient Sims is compatible with KoboldAI API backends, so any version of KoboldAI ([United-Branch](https://github.com/henk717/KoboldAI)/[0cc4m](https://github.com/0cc4m/KoboldAI)/[Koboldcpp](https://github.com/LostRuins/koboldcpp)) can be used as a backend.
 
-The current model used is [MythoMax-L2-13B-GPTQ](https://huggingface.co/TheBloke/MythoMax-L2-13B-GPTQ). Other models could be used in place of this, but this requires code changes to the sentient-sims-app to change the prompt formatting. I am constantly testing different models and this model has been the best so far to use.
+Koboldcpp can be used to offload some of the model to your CPU/memory instead of all in the GPU in case you have a smaller GPU. This makes the model incredibly slow to respond so your mileage may vary.
 
-Instructions and setup can be found here https://github.com/guspuffygit/sentient-sims-llm-exllama
+The current model used with Sentient Sims is [MythoMax-L2-13B-GPTQ](https://huggingface.co/TheBloke/MythoMax-L2-13B-GPTQ). Other models could be used in place of this, but this requires code changes to the sentient-sims-app to change the prompt formatting. I am constantly testing different models and this model has been the best so far to use.
 
 ## Other AIs
 There are many other services that could be used as an AI backend. I have investigated novelai and some others to be added as options but I haven't added them yet.
