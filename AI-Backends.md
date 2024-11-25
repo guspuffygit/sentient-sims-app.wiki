@@ -35,7 +35,7 @@ The Sentient Sims Uncensored AI was a service created to provide an uncensored a
 
 Players sometimes find that ChatGPT/OpenAI has overbearing censorship and will refuse to write about certain scenarios. In addition, OpenAI will use or look at data sent to them to train or ban players if their requests go against the [OpenAI terms of service](https://openai.com/policies/usage-policies).
 
-To use the Sentient Sims Uncensored AI you will need to subscribe via Patreon. To setup look at <insert link here>
+To use the Sentient Sims Uncensored AI you will need to subscribe via Patreon. To setup look at [Patreon Setup](https://github.com/guspuffygit/sentient-sims-app/wiki/Patreon-Setup)
 
 
 ## Local/Remote AI (Self Hosted/Free)
