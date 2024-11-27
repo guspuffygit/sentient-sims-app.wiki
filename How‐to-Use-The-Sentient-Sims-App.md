@@ -26,6 +26,8 @@ If you enable interaction mapping, once the mod hits an interaction that is not 
 
 ![image](https://github.com/user-attachments/assets/e0b3cd33-7379-416b-85b1-323656c7c9d7)
 
+To enable interaction mapping, open the console in game and type the command
+`enable_interaction_mapping`
 
 You can select one of the options:
 1. Skip
