@@ -23,7 +23,9 @@ As a result, there might be a slight delay in receiving responses, since two req
 Interaction mapping is similar to [animation mapping](https://github.com/guspuffygit/sentient-sims-app/wiki/External-Mod-Support#mapping-animations) where you can map interactions in the game or in mods that haven't been mapped in the mod yet.
 
 If you enable interaction mapping, once the mod hits an interaction that is not mapped, a notification will pop up asking if you want to map the interaction:
+
 ![image](https://github.com/user-attachments/assets/e0b3cd33-7379-416b-85b1-323656c7c9d7)
+
 
 You can select one of the options:
 1. Skip
