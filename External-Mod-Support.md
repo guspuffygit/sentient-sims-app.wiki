@@ -1,10 +1,13 @@
 This page is for external mods that are supported by Sentient Sims.
 
+Supported Mods:
+
+| Mod    | Creator | Support | Download |
+| -------- | ------- | -------- | ------- |
+| [Wicked Whims](#wicked-whims)  | TURBODRIVER    | [Patreon](https://www.patreon.com/wickedwoohoo) | [wickedwhimsmod.com](https://wickedwhimsmod.com/)    |
+
+
 # Wicked Whims
-
-TURBODRIVER's Patreon https://www.patreon.com/wickedwoohoo
-
-Wicked Whims Download https://wickedwhimsmod.com/
 
 Note, Wicked Whims support is disabled when using the OpenAI AI backend due to the [OpenAI Usage Policies](https://openai.com/policies/usage-policies).
 
