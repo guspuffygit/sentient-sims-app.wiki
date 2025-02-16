@@ -2,9 +2,10 @@ This page is for external mods that are supported by Sentient Sims.
 
 Supported Mods:
 
-| Mod    | Creator | Support | Download |
-| -------- | ------- | -------- | ------- |
-| [Wicked Whims](#wicked-whims)  | TURBODRIVER    | [Patreon](https://www.patreon.com/wickedwoohoo) | [wickedwhimsmod.com](https://wickedwhimsmod.com/)    |
+| Mod    | Creator | Support | Download | Mapped By |
+| -------- | ------- | -------- | ------- | ------- |
+| [Wicked Whims](#wicked-whims)  | TURBODRIVER    | [Patreon](https://www.patreon.com/wickedwoohoo) | [wickedwhimsmod.com](https://wickedwhimsmod.com/)    | [@Gus Puffy](https://discordapp.com/users/399734698823385088) |
+| [100 Base Game Traits](#100-base-game-traits)  | Vicky Sims (chingyu1023)    | [Patreon](https://www.patreon.com/chingyu1023) | [patreon.com](https://www.patreon.com/posts/100-base-game-v1-41969378)    | [@Jimantha](https://discordapp.com/users/200781211629649920)
 
 
 # Wicked Whims
@@ -45,3 +46,7 @@ If you are trying to map out one animation pack, you can install it and continua
 Once you restart your game only unmapped animations will be available to be selected which helps when mapping animations so you don’t get duplicates when initiating interactions.
 
 If you completely map an animation pack let me know and I will recognize you and add it to the list here!
+
+# 100 Base Game Traits
+
+Part 1, focused on own stimulation and emotional response, traits have been mapped into the mod and are supported by Sentient Sims.
