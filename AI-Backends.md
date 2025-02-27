@@ -2,7 +2,7 @@ There are currently three options to use as an AI backend to play Sentient Sims.
 
 * [Sentient Sims Uncensored AI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends#sentient-sims-uncensored-ai) (Patreon)
 * [Local/Remote AI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends#localremote-ai-self-hosted) (Free, requires RTX 3090/4090 GPU)
-* [Gemini]()  (Pay-as-you-go
+* Gemini  (Pay-as-you-go)
 * [OpenAI](https://github.com/guspuffygit/sentient-sims-app/wiki/AI-Backends#openai) (Pay-as-you-go)
 
 ## Sentient Sims Uncensored AI
