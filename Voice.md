@@ -6,10 +6,10 @@ When a text is generated in Sentient Sims, the AI will speak the text.
 
 To play using TTS, open the Settings > Voice in the app and check Enable Voice.
 
-Create an [ElevenLabs](https://elevenlabs.io/) API key and paste it into the [ElevenLabs](https://elevenlabs.io/) Key box.
+### ElevenLabs (Free Trial + Paid)
 
-ElevenLabs offers a free trial so you can try it out.
-
-Once you have pasted in the key, click "Test". You should be able to hear audio.
+1. Create an [ElevenLabs](https://elevenlabs.io/) API key and paste it into the ElevenLabs Key box.
+1. Once you have pasted in the key, click "Test". You should be able to hear audio.
+1. Done!
 
 <img width="918" alt="image" src="https://github.com/user-attachments/assets/295a3e3b-c720-4084-b68c-56f07124fc1f" />
