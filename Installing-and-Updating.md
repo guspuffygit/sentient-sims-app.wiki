@@ -20,21 +20,14 @@ To install the mod, first download the mod for you operating system here https:/
 
 
 ## Mac
-Intel Mac and m1/m2/m3 Macs are supported. Download the Mac version for your type of Mac.
+Intel Mac and m1/m2/m3 Macs are supported. Download the universal Mac version for installation on any Mac.
 
-NOTE: Mac version of the app does not auto-update. If a new version comes out you will need to repeat these steps.
+The Mac version now auto-updates, just like on Windows!
 
-1. Download the Mac version for your type of Mac
+1. Download the Mac universal version
 1. Install the app
-1. Open terminal
-1. Run the following command to unquarantine the app
-```
-xattr -d com.apple.quarantine /Applications/SentientSims.app
-```
-5. Run SentientSims
-6. If a new version is released, you will need to manually repeat the steps while installing the new version
-
-[Sentient Sims Mac Install](https://www.youtube.com/watch?v=F_poaWH4HTk)
+1. Run SentientSims
+1. Click "Open" on the popup, if Mac says that it was downloaded from the internet
 
 ## Linux/Steam Deck
 Linux and Steam Deck are supported as an AppImage.
