@@ -7,11 +7,10 @@ https://www.patreon.com/SentientSims
 ## Linking Patreon to Sentient Sims
 
 1. Open the Sentient Sims App
-1. Login to your Sentient Sims account
-1. Click the Link/Support on Patreon Button
-1. Login/Link your Patreon Account
-1. The app should reload, and it should say "Thank you for subscribing on Patreon" on the home page
-1. Open Settings > Select Sentient Sims Uncensored AI to use the uncensored AI
+1. Click Settings
+1. Click Setup Wizard
+1. Follow the prompts, and choose Sentient Sims AI
+1. Follow the prompts to link your Patreon
 
 ## Linking Discord
 
