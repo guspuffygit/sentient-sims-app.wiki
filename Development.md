@@ -5,7 +5,7 @@
 #### Exporting Traits
 1. Open Sims 4 Studio
 1. Content Management > Merge Packages
-1. Drag and drop all .package files from the mod
+1. Drag and drop all .package files from the mod that has the traits that you want to map
 1. Click Merge
 1. Save as <mod-name>-merged
 1. Open the merged.package in Sims 4 Studio
