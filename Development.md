@@ -10,7 +10,7 @@
 1. Save as mod-name-merged
 1. Open the mod-name-merged.package in Sims 4 Studio
 1. Click the "Type" column to sort by Type
-1. Click the first "Trait Tuning" and Shift + Click to select all of the "Trait Tuning" rows]
+1. Click the first "Trait Tuning" and Shift + Click to select all of the "Trait Tuning" rows
 1. Click Batch Export button at the bottom
 1. Create a new folder with a name like "SomeModTraits"
 1. The File name will say Export.binary, leave that as-is and click "Save" in that folder
