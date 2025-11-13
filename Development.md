@@ -7,7 +7,7 @@
 1. Content Management > Merge Packages
 1. Drag and drop all .package files from the mod that has the traits that you want to map
 1. Click Merge
-1. Save as <mod-name>-merged
+1. Save as mod-name-merged
 1. Open the merged.package in Sims 4 Studio
 1. Click the "Type" column to sort by Type
 1. Click the first "Trait Tuning" and Shift + Click to select all of the "Trait Tuning" rows]
