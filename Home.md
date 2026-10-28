@@ -1,1 +1,1 @@
-[www.sentientsimulations.com](https://www.sentientsimulations.com/getting-started)](https://www.sentientsimulations.com/getting-started)
+https://www.sentientsimulations.com/getting-started
